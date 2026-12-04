@@ -16,7 +16,7 @@ Execute each task sequentially (1 prompt = 1 task). Mark `[x]` once verified.
   - Export `useAppState()` and `useAppDispatch()` with boundary error checks.
 - [x] **Task 6: Dispatch-Only Consumer Component (`client/src/components/DispatchControls.jsx`)**
   - Consume ONLY `useAppDispatch()` to trigger theme toggles, tab switches, and live ticks while tracking its own render count (stays locked at 1 render).
-- [ ] **Task 7: State Consumer Component (`client/src/components/StateViewer.jsx`)**
+- [x] **Task 7: State Consumer Component (`client/src/components/StateViewer.jsx`)**
   - Consume `useAppState()` to display active theme, tab, live tick counter, and its own re-render count.
 - [ ] **Task 8: Root Application Assembly (`client/src/App.jsx`)**
   - Wrap `DispatchControls` and `StateViewer` inside `AppProvider` using clean JSX `className` attributes.
