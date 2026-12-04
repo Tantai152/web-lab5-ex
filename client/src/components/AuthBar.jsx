@@ -51,7 +51,7 @@ export default function AuthBar() {
           Authenticating…
         </span>
         {!hasValidConfig && (
-          <span style={{ fontSize: 0.72rem, color: '#94a3b8' }}>
+          <span style={{ fontSize: '0.72rem', color: '#94a3b8' }}>
             Firebase not configured — demo mode
           </span>
         )}
@@ -86,7 +86,7 @@ export default function AuthBar() {
             Sign in with Google
           </button>
           {!hasValidConfig && (
-            <span style={{ fontSize: 0.72rem, color: '#fbbf24' }}>
+            <span style={{ fontSize: '0.72rem', color: '#fbbf24' }}>
               (Demo User fallback)
             </span>
           )}

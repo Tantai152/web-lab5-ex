@@ -47,7 +47,7 @@ export default function RealtimeRoomPanel({ roomId }) {
 
       <div className="message-list" aria-live="polite">
         {messages.length === 0 ? (
-          <p style={{ color: '#94a3b8', fontSize: 0.82rem, textAlign: 'center', marginTop: 1.5rem }}>
+          <p style={{ color: '#94a3b8', fontSize: '0.82rem', textAlign: 'center', marginTop: '1.5rem' }}>
             No messages yet. Switch rooms or send a preview message.
           </p>
         ) : (
