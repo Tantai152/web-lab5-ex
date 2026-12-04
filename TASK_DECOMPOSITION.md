@@ -7,4 +7,4 @@ Execute each task sequentially with an atomic Git commit after every step. Mark 
 - [x] **Task 3: Short-Video Reels Dataset (`client/src/data/mockReels.js`)**
 - [x] **Task 4: `ReelCard` with `IntersectionObserver({ threshold: 0.75 })` (`client/src/components/ReelCard.jsx`)**
 - [x] **Task 5: Vertical Snap Feed Container (`client/src/components/ReelsFeed.jsx`)**
-- [ ] **Task 6: Root Application Assembly (`client/src/App.jsx`)**
+- [x] **Task 6: Root Application Assembly (`client/src/App.jsx`)**
