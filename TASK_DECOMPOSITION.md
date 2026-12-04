@@ -12,7 +12,7 @@ Execute each task sequentially (1 prompt = 1 task). Mark `[x]` once verified.
   - Implement side-effect-free `appReducer(state, action)` handling `TOGGLE_THEME`, `SET_TAB`, and `INCREMENT_LIVE_TICK`.
 - [ ] **Task 4: Split Context Providers (`client/src/context/AppProvider.jsx`)**
   - Create `AppStateContext` and `AppDispatchContext`, wire `useReducer`, and sync `document.documentElement.dataset.theme` via `useEffect`.
-- [ ] **Task 5: Safe Context Consumer Hooks (`client/src/context/useAppContexts.js`)**
+- [x] **Task 5: Safe Context Consumer Hooks (`client/src/context/useAppContexts.js`)**
   - Export `useAppState()` and `useAppDispatch()` with boundary error checks.
 - [ ] **Task 6: Dispatch-Only Consumer Component (`client/src/components/DispatchControls.jsx`)**
   - Consume ONLY `useAppDispatch()` to trigger theme toggles, tab switches, and live ticks while tracking its own render count (stays locked at 1 render).
