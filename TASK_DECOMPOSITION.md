@@ -7,5 +7,5 @@ Execute each task sequentially with an atomic Git commit after every step. Mark 
 - [x] **Task 2: Real-Time Room & WebSocket Lifecycle Terminal CSS (`client/src/index.css`)**
 - [x] **Task 3: Firebase v10+ Modular SDK Auth Config (`client/src/config/firebase.js`)**
 - [x] **Task 4: Leak-Free `useRealtimeRoom` Pusher Hook (`client/src/hooks/useRealtimeRoom.js`)**
-- [ ] **Task 5: Modular Auth Bar & Room Chat Panel (`client/src/components/AuthBar.jsx`, `client/src/components/RealtimeRoomPanel.jsx`)**
+- [x] **Task 5: Modular Auth Bar & Room Chat Panel (`client/src/components/AuthBar.jsx`, `client/src/components/RealtimeRoomPanel.jsx`)**
 - [ ] **Task 6: Root Application with Room Switcher & Unmount Leak Test (`client/src/App.jsx`)**
