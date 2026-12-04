@@ -1,0 +1,15 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lab 5 Exercise 1.2 - Express 5 & Mongoose 8 Atomic $inc Reels Backend",
+  "scripts": {
+    "start": "node index.js",
+    "test:concurrency": "node scripts/testConcurrency.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.4.5"
+  }
+}
