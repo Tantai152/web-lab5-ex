@@ -3,7 +3,7 @@
 
 Execute each task sequentially with an atomic Git commit after every step. Mark `[x]` once verified.
 
-- [ ] **Task 1: Server Scaffold & `.env.example` (`server/package.json`, `server/.env.example`)**
+- [x] **Task 1: Server Scaffold & `.env.example` (`server/package.json`, `server/.env.example`)**
 - [ ] **Task 2: MongoDB & Pusher Server Configs (`server/config/db.js`, `server/config/pusher.js`)**
 - [ ] **Task 3: Normalized `Message` Mongoose 8 Schema (`server/models/Message.js`)**
 - [ ] **Task 4: Firebase ID Token Verification Middleware (`server/middleware/verifyFirebaseToken.js`)**
