@@ -8,4 +8,4 @@ Execute each task sequentially with an atomic Git commit after every step. Mark 
 - [x] **Task 3: Normalized `Message` Mongoose 8 Schema (`server/models/Message.js`)**
 - [x] **Task 4: Firebase ID Token Verification Middleware (`server/middleware/verifyFirebaseToken.js`)**
 - [x] **Task 5: MongoDB Change Stream -> Pusher Broadcaster (`server/streams/changeStream.js`)**
-- [ ] **Task 6: Token-Verified Messages Router & Express 5 Entrypoint (`server/routes/messages.js`, `server/index.js`)**
+- [x] **Task 6: Token-Verified Messages Router & Express 5 Entrypoint (`server/routes/messages.js`, `server/index.js`)**
