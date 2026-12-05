@@ -6,5 +6,5 @@ Execute each task sequentially with an atomic Git commit after every step. Mark 
 - [x] **Task 2: Agent Discoverability Manifest (`client/public/llms.txt`)**
 - [x] **Task 3: WebMCP `requestUserInteraction()` Runtime Shim (`client/src/utils/webmcpHitlShim.js`)**
 - [x] **Task 4: State-Mutating `sendSupportMessage` Tool with HITL Consent Guard (`client/src/tools/sendSupportMessage.js`)**
-- [ ] **Task 5: Human-in-the-Loop Confirmation Modal (`client/src/components/HitlConsentModal.jsx`)**
+- [x] **Task 5: Human-in-the-Loop Confirmation Modal (`client/src/components/HitlConsentModal.jsx`)**
 - [ ] **Task 6: Agent Governance Console & Root App (`client/src/components/AgentGovernanceConsole.jsx`, `client/src/App.jsx`)**
