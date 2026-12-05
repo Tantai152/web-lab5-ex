@@ -106,11 +106,11 @@ export function ensureWebMcpHitlPolyfill() {
         throw new Error(`Unsupported interaction type: ${type}`);
       }
 
-      return new Promise((resolve) => {
+      return new Promise((resolve, reject) => {
         const request = { type: 'confirm', prompt, id: `hitl-${Date.now()}` };
+        pendingResolver = { resolve, reject };
         storePendingRequest(request);
-        pendingResolver = resolve;
-        notifyListeners('request-interaction', request);
+        notifyListeners('request-interaction', { ...request, resolve, reject });
       });
     },
 
